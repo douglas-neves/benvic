@@ -18,9 +18,9 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: "Kenvix — Importação direta da China",
+  title: "Benvic — Importação direta da China",
   description:
-    "Pré-lançamento do e-commerce Kenvix. EPIs, eletrônicos e utilidades com preço de importação direta e estoque no Brasil.",
+    "Pré-lançamento do e-commerce Benvic. EPIs, eletrônicos e utilidades com preço de importação direta e estoque no Brasil.",
 };
 
 export const viewport: Viewport = {
@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <head>
         <Script
-          id="kenvix-theme-init"
+          id="benvic-theme-init"
           src="/theme-init.js"
           strategy="beforeInteractive"
         />

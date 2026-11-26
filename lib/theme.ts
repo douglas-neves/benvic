@@ -1,6 +1,6 @@
 export type Theme = "dark" | "light";
 
-export const THEME_STORAGE_KEY = "kenvix-theme";
+export const THEME_STORAGE_KEY = "benvic-theme";
 
 export function readInitialTheme(): Theme {
   if (typeof document === "undefined") return "dark";

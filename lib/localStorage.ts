@@ -36,7 +36,7 @@ export function safeSetJSON(key: string, value: unknown): boolean {
 }
 
 export const STORAGE_KEYS = {
-  theme: "kenvix-theme",
-  prelaunchEmails: "kenvix-prelaunch-emails",
-  subscribed: "kenvix-subscribed",
+  theme: "benvic-theme",
+  prelaunchEmails: "benvic-prelaunch-emails",
+  subscribed: "benvic-subscribed",
 } as const;

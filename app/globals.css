@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   Kenvix Design System — dual-mode tokens (CSS-first, Tailwind v4)
-   Source of truth: design-system/kenvix/MASTER.md
-                    design-system/kenvix/pages/hero-roadmap.md
-                    design-system/kenvix/pages/vitrine-connect.md
+   Benvic Design System — dual-mode tokens (CSS-first, Tailwind v4)
+   Source of truth: design-system/benvic/MASTER.md
+                    design-system/benvic/pages/hero-roadmap.md
+                    design-system/benvic/pages/vitrine-connect.md
    ========================================================================== */
 
 @theme {

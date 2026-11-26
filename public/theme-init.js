@@ -1,6 +1,6 @@
 (function () {
   try {
-    var stored = localStorage.getItem("kenvix-theme");
+    var stored = localStorage.getItem("benvic-theme");
     var theme =
       stored === "light" || stored === "dark"
         ? stored

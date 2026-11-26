@@ -133,7 +133,7 @@ export function SubscribeModal({ open, onClose, onSuccess }: SubscribeModalProps
           id="subscribe-desc"
           className="mt-4 font-sans text-[14px] leading-[1.5] text-[color:var(--color-text-muted)]"
         >
-          Deixe seu e-mail para receber o convite quando a Kenvix abrir oficialmente.
+          Deixe seu e-mail para receber o convite quando a Benvic abrir oficialmente.
           Sem spam — apenas o aviso de lançamento.
         </p>
 
