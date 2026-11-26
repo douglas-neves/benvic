@@ -9,7 +9,7 @@ const ICONS: Record<CategoryIconName, LucideIcon> = {
 
 export function CategoryCard({ tag, title, description, chips, iconName, tile }: Category) {
   const Icon = ICONS[iconName];
-  const whatsappHref = `https://wa.me/5511999999999?text=${encodeURIComponent(
+  const whatsappHref = `https://wa.me/5565999152951?text=${encodeURIComponent(
     `Quero saber sobre ${title}`
   )}`;
   return (

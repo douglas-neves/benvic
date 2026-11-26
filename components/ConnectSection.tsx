@@ -38,7 +38,7 @@ export function ConnectSection() {
           <div className="mt-8 hidden lg:block">
             <a
               id="orcamento"
-              href="https://wa.me/5511999999999?text=Quero%20solicitar%20or%C3%A7amento%20de%20lote"
+              href="https://wa.me/5565999152951?text=Quero%20solicitar%20or%C3%A7amento%20de%20lote"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary w-[320px]"
@@ -78,7 +78,7 @@ export function ConnectSection() {
 
         <div id="contato" className="mt-10 flex flex-col items-center lg:hidden">
           <a
-            href="https://wa.me/5511999999999?text=Quero%20solicitar%20or%C3%A7amento%20de%20lote"
+            href="https://wa.me/5565999152951?text=Quero%20solicitar%20or%C3%A7amento%20de%20lote"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary w-full md:w-[360px]"

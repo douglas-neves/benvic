@@ -12,7 +12,7 @@ const NAV_ITEMS = [
 ];
 
 const WHATSAPP_HREF =
-  "https://wa.me/5511999999999?text=Ol%C3%A1%2C%20quero%20conversar%20com%20a%20Benvic";
+  "https://wa.me/5565999152951?text=Ol%C3%A1%2C%20quero%20conversar%20com%20a%20Benvic";
 
 export function TopBar() {
   const [open, setOpen] = useState(false);
